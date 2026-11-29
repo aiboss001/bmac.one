@@ -23,11 +23,17 @@ Turn your AI into a specialist with powerful, purpose-built, open-source skills 
 
 New skills are released as they become ready. Each repository includes its supported platforms and instructions for getting started.
 
-## The Next Generation of AI Skills
+## Skills for Running a Business
 
-I'm also developing a new generation of skills designed around business ownership, growth and autonomy.
+A new generation of skills designed around business ownership, growth and autonomy.
 
-**Builder · Founder · Closer · Funder · Owner**
+| Skill | What it empowers you to do |
+|---|---|
+| 🧱 **[Builder](https://github.com/bmacbuilds/builder-skill)** | Build an AI agent for a real business, tested on its own example and ready to hand over. |
+| 🚀 **[Founder](https://github.com/bmacbuilds/founder-skill)** | Test a business before you launch it: a board, simulated buyers, pricing and the real margins. |
+| 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Run a small sales team: leads, cold email for your yes, follow-ups, proposals and contracts. |
+| 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Take a startup from idea to a funded round: the model, the pitch deck and investors ranked by fit. |
+| 🏢 **[Owner](https://github.com/bmacbuilds/owner-skill)** | Run a small business: cash, bills, invoices, the month-end close, hiring and a Monday brief. |
 
 ## Learn With Me
 
@@ -51,4 +57,4 @@ My free skills help you experience what's possible. Ownbox provides the foundati
 
 ---
 
-**Build it. Use it. Own it.**
+**Dream it. Build it. Own it.**
