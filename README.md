@@ -57,4 +57,4 @@ My free skills help you experience what's possible. Ownbox provides the foundati
 
 ---
 
-**Dream it. Build it. Own it.**
+**Dream it. Run it. Own it.**
