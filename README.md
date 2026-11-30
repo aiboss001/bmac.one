@@ -29,7 +29,7 @@ A new generation of skills designed around business ownership, growth and autono
 
 | Skill | What it empowers you to do |
 |---|---|
-| 🧱 **[Builder](https://github.com/bmacbuilds/builder-skill)** | Build an AI agent for a real business, tested on its own example and ready to hand over. |
+| 🛠️ **[Builder](https://github.com/bmacbuilds/builder-skill)** | Build an AI agent for a real business, tested on its own example and ready to hand over. |
 | 🚀 **[Founder](https://github.com/bmacbuilds/founder-skill)** | Test a business before you launch it: a board, simulated buyers, pricing and the real margins. |
 | 🤝 **[Closer](https://github.com/bmacbuilds/closer-skill)** | Run a small sales team: leads, cold email for your yes, follow-ups, proposals and contracts. |
 | 💰 **[Funder](https://github.com/bmacbuilds/funder-skill)** | Take a startup from idea to a funded round: the model, the pitch deck and investors ranked by fit. |
